@@ -14,17 +14,28 @@ Id integer, not null, primary key
 
 
 Images
-	Id null: false
-	url null: false
-	user_id null: false
+
+	Id integer, primary key, not null
+
+	url string, not null
+
+	user_id integer, not null, foreign key
+
 Albums
-	Id null: false
-	User_id null: false
+
+	Id integer, primary key, not null
+
+	User_id integer, foreign key, not null
+
 Comments
-	id null: false
-	User_id null: false
-	Image_id null: false
-	Body null: false
+
+	id integer, not null, primary key
+
+	User_id integer, not null, foreign key
+
+	Image_id integer, not null, foreign key
+
+	Body text, not null
 
 
 ```
