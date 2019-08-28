@@ -1,12 +1,16 @@
-| ----------- | ----------- |
+Users
+	Id integer, not null, primary key
 
->Users
-	Id null: false
-	Username (optional)
-	Password_digest (optional)
-	Session_token null: false
-	Created_at
-	Updated_at
+	Username string, not null, unique
+
+	Password_digest, string, not null
+
+	Session_token string, not null
+
+	Created_at datetime, not null
+
+	Updated_at datetime, not null
+
 
 Images
 	Id null: false
