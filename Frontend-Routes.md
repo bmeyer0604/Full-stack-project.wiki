@@ -1,14 +1,14 @@
 Frontend Routes
 
-Root
+-Root
 
-  App
+  -App
 
-    Navbar
+    -Navbar
 
-    Explore tags
+    -Explore tags
 
-    Viral pics
+    -Viral pics
 
-    Footer
+    -Footer
 
