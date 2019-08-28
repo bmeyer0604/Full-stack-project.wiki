@@ -2,7 +2,7 @@ Frontend Routes
 
 -Root
 
-  -App
+  -Main Page
 
     -Navbar
 
@@ -12,3 +12,22 @@ Frontend Routes
 
     -Footer
 
+  -Image Page
+
+    -Navbar
+
+    -Image
+
+    -Sidebar
+
+    -Share bar
+
+    -Input comment
+
+    -Comments
+
+      -User/Comment info
+
+      -Comment body
+
+      -Reply/Upvote/Downvote buttons
