@@ -1,5 +1,6 @@
 Users
-	Id integer, not null, primary key
+	
+        Id integer, not null, primary key
 
 	Username string, not null, unique
 
