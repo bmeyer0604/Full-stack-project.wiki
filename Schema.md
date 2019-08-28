@@ -1,3 +1,25 @@
+Users
+	Id null: false
+	Username (optional)
+	Password_digest (optional)
+	Session_token null: false
+	Created_at
+	Updated_at
+
+Images
+	Id null: false
+	url null: false
+	user_id null: false
+Albums
+	Id null: false
+	User_id null: false
+Comments
+	id null: false
+	User_id null: false
+	Image_id null: false
+	Body null: false
+
+
 ```
 {
 	Entities: {
