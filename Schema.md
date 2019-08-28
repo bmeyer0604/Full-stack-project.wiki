@@ -1,4 +1,6 @@
-Users
+| ----------- | ----------- |
+
+>Users
 	Id null: false
 	Username (optional)
 	Password_digest (optional)
