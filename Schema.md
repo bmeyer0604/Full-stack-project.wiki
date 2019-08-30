@@ -19,11 +19,15 @@ Images
 
 	url string, not null
 
+        description text
+
 	user_id integer, not null, foreign key
 
 Albums
 
 	id integer, primary key, not null
+
+        name string, not null
 
 	user_id integer, foreign key, not null
 
