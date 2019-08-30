@@ -1,73 +1,72 @@
 ```
 {
-	Entities: {
-		User: {
+	entities: {
+		user: {
 			1: {
-				Id: 1,
-				Username: pwnyurmum
+				id: 1,
+				username: pwnyurmum
 			},
 			2: {
-				Id: 2,
-				Username: Leroy_jenkins
+				id: 2,
+				username: Leroy_jenkins
 			}
 		},
-		Images: {
+		images: {
 			1: {
-				Id: 1,
-				User_id: 1,
-				url: http://imgur.com/1
+				id: 1,
+				user_id: 1,
+				url: "http://imgur.com/1"
 			},
 			2: {
-				Id: 2,
-				User_id: 2,
-				url: http://imgur.com/2
+				id: 2,
+				user_id: 2,
+				url: "http://imgur.com/2"
 			},
 			3: {
-				Id: 3,
-				User_id: 2,
-				url: http://imgur.com/3
+				id: 3,
+				user_id: 2,
+				url: "http://imgur.com/3"
 			}
 		},
-		Albums: {
+		albums: {
 			1: {
-				Id: 1,
-				User_id: 2,
-				url: http://imgur.com/Leroy_jenkins
+				id: 1,
+				user_id: 2,
 			}
 		},
-		Comments: {
+		comments: {
 			1: {
-				Id: 1,
-				User_id: 1,
-				Image_id: 1,
-				Body: “This is the dumbest picture ever”
+				id: 1,
+				user_id: 1,
+				image_id: 1,
+				body: “This is the dumbest picture ever”
 			},
 			2: {
-				Id: 2,
-				User_id: 2,
-				Image_id: 1,
-				Body: “no u”
+				id: 2,
+				user_id: 2,
+				image_id: 1,
+				body: “no u”
 			},
 			3: {
-				Id: 3,
-				User_id: 2,
-				Image_id: 1,
-				Body: “gtfo loser”
+				id: 3,
+				user_id: 2,
+				image_id: 1,
+				body: “gtfo loser”
 			},
 			4: {
-				Id: 4,
-				User_id: 1,
-				Image_id: 2,
-				Body: “This is the best picture ever!!!1”
+				id: 4,
+				user_id: 1,
+				image_id: 2,
+				body: “This is the best picture ever!!!1”
 			}
 		}
 	},
-	Ui: {
-		Loading: true/false
+	ui: {
+		loading: true/false
 	},
-	Errors: {
-		Login: [“Incorrect username/password”]
+	errors: {
+		login: [“Incorrect username/password”]
 	},
-	Session: {currentUserId: 1}
+	session: {currentUserId: 1}
 }
 ```
